@@ -1,12 +1,20 @@
 import os
 import time
+import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 
-# Load environment variables
+# Load local environment variables
 load_dotenv()
 
-api_key = os.getenv("GEMINI_API_KEY")
+# Get API key from Streamlit Secrets or local .env
+try:
+    api_key = st.secrets.get("GEMINI_API_KEY")
+except Exception:
+    api_key = None
+
+if not api_key:
+    api_key = os.getenv("GEMINI_API_KEY")
 
 client = genai.Client(api_key=api_key) if api_key else None
 
@@ -14,9 +22,8 @@ client = genai.Client(api_key=api_key) if api_key else None
 def ask_gemini(df, question, local_answer):
 
     if client is None:
-        return None, "Gemini API key not found in .env file."
+        return None, "Gemini API key not found. Please configure Streamlit Secrets or .env."
 
-    # Prepare dataset information
     dataset_info = f"""
     Dataset columns:
     {list(df.columns)}
@@ -31,7 +38,6 @@ def ask_gemini(df, question, local_answer):
     {local_answer}
     """
 
-    # Prepare AI prompt
     prompt = f"""
     You are an expert AI Data Analyst.
 
@@ -43,22 +49,20 @@ def ask_gemini(df, question, local_answer):
     {question}
 
     Instructions:
-    1. Answer using the available dataset information.
+    1. Answer using available dataset information.
     2. Explain in simple English.
     3. Provide accurate insights.
     4. Do not invent numbers.
-    5. If information is insufficient, clearly mention it.
+    5. Mention if information is insufficient.
     6. Use bullet points where helpful.
     7. Give a professional answer.
     """
 
-    # Automatic retry system
     max_retries = 3
 
     for attempt in range(max_retries):
 
         try:
-
             response = client.models.generate_content(
                 model="gemini-3.5-flash-lite",
                 contents=prompt
@@ -73,7 +77,6 @@ def ask_gemini(df, question, local_answer):
 
             error_message = str(e)
 
-            # Check temporary server or rate-limit errors
             temporary_error = (
                 "503" in error_message
                 or "429" in error_message
@@ -85,25 +88,13 @@ def ask_gemini(df, question, local_answer):
             if temporary_error:
 
                 if attempt < max_retries - 1:
-
                     wait_time = 2 ** (attempt + 1)
-
-                    print(
-                        f"Gemini temporarily unavailable. "
-                        f"Retrying in {wait_time} seconds..."
-                    )
-
                     time.sleep(wait_time)
 
                 else:
-
-                    return None, (
-                        "Gemini is currently busy. "
-                        "Please try again after some time."
-                    )
+                    return None, "Gemini is busy. Please try again later."
 
             else:
-
                 return None, error_message
 
     return None, "Gemini could not process your request."

@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Product,Category,Region,Sales_Channel,Quantity,Unit_Price,Discount,Sales,Profit,Customer_Rating
+ORD1001,2026-05-06,Smartphone,Electronics,South,Online,1,22000,0.1,19800.0,14800.0,4.0
+ORD1002,2026-01-17,Smartphone,Electronics,North,Online,2,22000,0.15,37400.0,27400.0,3.0
+ORD1003,2026-10-07,Office Chair,Furniture,West,Online,1,6500,0.05,6175.0,4375.0,5.0
+ORD1004,2026-03-23,Monitor,Electronics,West,Retail,5,14000,0.0,70000.0,52500.0,4.0
+ORD1005,2026-02-22,Headphones,Electronics,North,Retail,4,2500,0.1,9000.0,5400.0,
+ORD1006,2026-01-23,Notebook,Stationery,West,Partner,6,80,0.1,432.0,252.0,2.0
+ORD1007,2026-11-18,Pen Pack,Stationery,Central,Retail,2,120,0.1,216.0,126.0,5.0
+ORD1008,2026-04-27,Office Chair,Furniture,East,Online,2,6500,0.0,13000.0,9400.0,3.0
+ORD1009,2026-05-23,Office Chair,Furniture,West,Partner,2,6500,0.15,11050.0,7450.0,3.0
+ORD1010,2026-07-01,Notebook,Stationery,South,Partner,3,80,0.1,216.0,126.0,4.0
+ORD1011,2026-03-25,Smartphone,Electronics,West,Retail,3,22000,0.05,62700.0,47700.0,4.0
+ORD1012,2026-01-29,Backpack,Accessories,South,Online,4,1800,0.1,6480.0,4080.0,3.0
+ORD1013,2026-02-03,Notebook,Stationery,South,Partner,7,80,0.1,504.0,294.0,4.0
+ORD1014,2026-07-22,Notebook,Stationery,West,Online,4,80,0.15,272.0,152.0,4.0
+ORD1015,2026-10-27,Headphones,Electronics,West,Partner,4,2500,0.1,9000.0,5400.0,5.0
+ORD1016,2026-09-18,Notebook,Stationery,West,Online,4,80,0.05,304.0,184.0,3.0
+ORD1017,2026-11-18,Laptop,Electronics,South,Partner,2,55000,0.05,104500.0,80500.0,5.0
+ORD1018,2026-07-15,Monitor,Electronics,Central,Retail,2,14000,0.15,23800.0,16800.0,5.0
+ORD1019,2026-10-02,Desk,Furniture,,Partner,1,9000,0.0,9000.0,6500.0,4.0
+ORD1020,2026-03-22,Smartphone,Electronics,West,Online,5,22000,0.15,93500.0,68500.0,4.0
+ORD1021,2026-11-17,Desk,Furniture,East,Partner,3,9000,0.0,27000.0,19500.0,5.0
+ORD1022,2026-07-11,Monitor,Electronics,South,Partner,4,14000,0.05,53200.0,39200.0,3.0
+ORD1023,2026-09-08,Backpack,Accessories,North,Online,1,1800,0.1,1620.0,1020.0,4.0
+ORD1024,2026-05-04,Desk,Furniture,Central,Online,4,9000,0.0,36000.0,26000.0,2.0
+ORD1025,2026-03-07,Water Bottle,Accessories,West,Partner,2,450,0.05,855.0,555.0,3.0
+ORD1026,2026-10-04,Desk,Furniture,South,Partner,7,9000,0.05,59850.0,42350.0,4.0
+ORD1027,2026-09-22,Pen Pack,Stationery,West,Online,6,120,0.15,612.0,342.0,3.0
+ORD1028,2026-01-11,Office Chair,Furniture,Central,Partner,2,6500,0.1,11700.0,8100.0,3.0
+ORD1029,2026-02-06,Monitor,Electronics,North,Online,4,14000,0.0,56000.0,42000.0,2.0
+ORD1030,2026-09-21,Laptop,Electronics,South,Retail,6,55000,0.0,330000.0,258000.0,4.0
+ORD1031,2026-10-20,Water Bottle,Accessories,Central,Retail,4,450,0.05,1710.0,1110.0,3.0
+ORD1032,2026-02-18,Water Bottle,Accessories,North,Partner,7,450,0.05,2992.5,1942.5,5.0
+ORD1033,2026-08-28,Notebook,Stationery,North,Partner,7,80,0.15,476.0,266.0,4.0
+ORD1034,2026-06-23,Smartphone,Electronics,North,Online,1,22000,0.15,18700.0,13700.0,3.0
+ORD1035,2026-08-05,Office Chair,Furniture,South,Retail,8,6500,0.05,49400.0,35000.0,5.0
+ORD1036,2026-10-09,Office Chair,Furniture,North,Online,2,6500,0.15,11050.0,7450.0,4.0
+ORD1037,2026-05-02,Backpack,Accessories,South,Retail,1,1800,0.0,1800.0,1200.0,5.0
+ORD1038,2026-01-31,Water Bottle,Accessories,South,Retail,4,450,,1530.0,930.0,2.0
+ORD1039,2026-05-27,Pen Pack,Stationery,West,Partner,5,120,0.15,510.0,285.0,4.0
+ORD1040,2026-04-08,Backpack,Accessories,East,Online,8,1800,0.05,13680.0,8880.0,2.0
+ORD1041,2026-01-30,Monitor,Electronics,North,Partner,1,14000,0.1,12600.0,9100.0,5.0
+ORD1042,2026-09-18,Backpack,Accessories,North,Online,3,1800,0.0,5400.0,3600.0,2.0
+ORD1043,2026-07-26,Monitor,Electronics,North,Partner,2,14000,0.05,26600.0,19600.0,3.0
+ORD1044,2026-08-03,Monitor,Electronics,Central,Partner,1,14000,0.0,14000.0,10500.0,5.0
+ORD1045,2026-06-10,Notebook,Stationery,South,Retail,5,80,0.05,380.0,230.0,5.0
+ORD1046,2026-06-11,Headphones,Electronics,North,Online,5,2500,0.15,10625.0,6125.0,5.0
+ORD1047,2026-10-03,Monitor,Electronics,South,Partner,2,14000,0.0,28000.0,21000.0,4.0
+ORD1048,2026-05-06,Headphones,Electronics,East,Retail,6,2500,0.0,15000.0,9600.0,3.0
+ORD1049,2026-10-11,Water Bottle,Accessories,East,Partner,5,450,0.0,2250.0,1500.0,2.0
+ORD1050,2026-02-24,Headphones,Electronics,Central,Online,5,2500,0.0,12500.0,8000.0,4.0
+ORD1051,2026-04-15,Desk,Furniture,East,Partner,4,9000,0.1,32400.0,22400.0,5.0
+ORD1052,2026-11-21,Desk,Furniture,West,Retail,1,9000,0.0,9000.0,6500.0,2.0
+ORD1053,2026-11-23,Laptop,Electronics,East,Online,6,55000,0.05,313500.0,241500.0,4.0
+ORD1054,2026-02-27,Water Bottle,Accessories,North,Partner,7,450,0.0,3150.0,2100.0,3.0
+ORD1055,2026-10-26,Backpack,Accessories,Central,Online,1,1800,0.1,1620.0,1020.0,5.0
+ORD1056,2026-07-06,Headphones,Electronics,North,Retail,1,2500,0.1,2250.0,1350.0,3.0
+ORD1057,2026-10-14,Office Chair,Furniture,West,Partner,2,6500,0.1,11700.0,8100.0,4.0
+ORD1058,2026-04-01,Headphones,Electronics,West,Online,4,2500,0.05,9500.0,5900.0,3.0
+ORD1059,2026-05-17,Notebook,Stationery,South,Partner,7,80,0.05,532.0,322.0,2.0
+ORD1060,2026-04-24,Pen Pack,Stationery,South,Retail,1,120,0.15,102.0,57.0,4.0
+ORD1061,2026-01-13,Desk,Furniture,South,Retail,4,9000,0.05,34200.0,24200.0,4.0
+ORD1062,2026-06-29,Desk,Furniture,Central,Retail,2,9000,0.1,16200.0,11200.0,4.0
+ORD1063,2026-03-01,Backpack,Accessories,East,Online,6,1800,0.0,10800.0,7200.0,5.0
+ORD1064,2026-11-02,Desk,Furniture,West,Retail,1,9000,0.0,9000.0,6500.0,4.0
+ORD1065,2026-07-17,Notebook,Stationery,Central,Online,7,80,0.0,560.0,350.0,4.0
+ORD1066,2026-09-24,Laptop,Electronics,Central,Partner,7,55000,0.0,385000.0,301000.0,4.0
+ORD1067,2026-02-05,Office Chair,Furniture,East,Partner,6,6500,0.15,33150.0,22350.0,4.0
+ORD1068,2026-07-29,Smartphone,Electronics,East,Retail,5,22000,0.1,99000.0,74000.0,4.0
+ORD1069,2026-08-04,Desk,Furniture,West,Partner,3,9000,0.05,25650.0,18150.0,4.0
+ORD1070,2026-10-08,Headphones,Electronics,North,Retail,5,2500,0.15,10625.0,6125.0,4.0
+ORD1071,2026-08-27,Office Chair,Furniture,West,Retail,7,6500,0.1,40950.0,28350.0,4.0
+ORD1072,2026-02-13,Office Chair,Furniture,East,Partner,8,6500,0.05,49400.0,35000.0,4.0
+ORD1073,2026-05-01,Monitor,Electronics,East,Online,6,14000,0.0,84000.0,,3.0
+ORD1074,2026-01-24,Office Chair,Furniture,South,Retail,3,6500,0.0,19500.0,14100.0,5.0
+ORD1075,2026-11-19,Smartphone,Electronics,Central,Online,8,22000,0.15,149600.0,109600.0,4.0
+ORD1076,2026-05-05,Pen Pack,Stationery,South,Partner,8,120,0.15,816.0,456.0,4.0
+ORD1077,2026-04-23,Laptop,Electronics,South,Partner,2,55000,0.15,93500.0,69500.0,5.0
+ORD1078,2026-03-04,Water Bottle,Accessories,West,Online,1,450,0.05,427.5,277.5,3.0
+ORD1079,2026-11-10,Water Bottle,Accessories,Central,Retail,6,450,0.15,2295.0,1395.0,3.0
+ORD1080,2026-09-01,Backpack,Accessories,West,Retail,8,1800,0.05,13680.0,8880.0,3.0
+ORD1081,2026-11-17,Office Chair,Furniture,South,Retail,5,6500,0.15,27625.0,18625.0,5.0
+ORD1082,2026-05-20,Smartphone,Electronics,East,Retail,5,22000,0.05,104500.0,79500.0,5.0
+ORD1083,2026-04-29,Smartphone,Electronics,West,Partner,3,22000,0.05,62700.0,47700.0,3.0
+ORD1084,2026-07-28,Office Chair,Furniture,East,Partner,2,6500,0.15,11050.0,7450.0,5.0
+ORD1085,2026-08-04,Pen Pack,Stationery,West,Partner,1,120,0.05,114.0,69.0,4.0
+ORD1086,2026-01-04,Laptop,Electronics,East,Retail,7,55000,0.15,327250.0,243250.0,3.0
+ORD1087,2026-09-07,Pen Pack,Stationery,South,Retail,7,120,0.05,798.0,483.0,5.0
+ORD1088,2026-06-22,Water Bottle,Accessories,West,Partner,1,450,0.15,382.5,232.5,3.0
+ORD1089,2026-07-21,Water Bottle,Accessories,Central,Partner,3,450,0.0,1350.0,900.0,4.0
+ORD1090,2026-03-11,Laptop,Electronics,West,Online,2,55000,0.15,93500.0,69500.0,2.0
+ORD1013,2026-02-03,Notebook,Stationery,South,Partner,7,80,0.1,504.0,294.0,4.0
+ORD1092,2026-05-10,Pen Pack,Stationery,North,Retail,5,120,0.15,510.0,285.0,2.0
+ORD1093,2026-04-25,Backpack,Accessories,North,Partner,1,1800,0.1,1620.0,1020.0,2.0
+ORD1094,2026-01-11,Laptop,Electronics,Central,Online,4,55000,0.05,209000.0,161000.0,3.0
+ORD1095,2026-10-16,Headphones,Electronics,South,Retail,8,2500,0.0,20000.0,12800.0,4.0
+ORD1096,2026-11-07,Desk,Furniture,Central,Partner,6,9000,0.05,51300.0,36300.0,4.0
+ORD1097,2026-02-25,Smartphone,Electronics,Central,Online,3,22000,0.1,59400.0,44400.0,4.0
+ORD1098,2026-04-12,Monitor,Electronics,North,Partner,7,14000,0.15,83300.0,58800.0,4.0
+ORD1099,2026-11-04,Office Chair,Furniture,North,Partner,2,6500,0.1,11700.0,8100.0,3.0
+ORD1100,2026-07-09,Laptop,Electronics,North,Partner,6,55000,0.15,280500.0,208500.0,4.0
