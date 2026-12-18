@@ -1,0 +1,13 @@
+Date,Region,Product,Units,Sales,Profit
+2026-01-03,North,Laptop,4,2400,420
+2026-01-05,South,Phone,8,4000,640
+2026-01-08,East,Tablet,5,1500,250
+2026-01-12,West,Laptop,3,1800,315
+2026-01-15,North,Phone,6,3000,480
+2026-01-19,South,Tablet,7,2100,350
+2026-01-22,East,Laptop,5,3000,525
+2026-01-25,West,Phone,4,2000,320
+2026-01-28,North,Tablet,6,1800,300
+2026-02-02,South,Laptop,2,1200,210
+2026-02-06,East,Phone,9,4500,720
+2026-02-10,West,Tablet,3,900,150
